@@ -3,7 +3,7 @@
   "id": "orca-neon-oled-theme",
   "publisher": "gucciy69",
   "name": "Neon OLED Dark & Bright Code for Orca",
-  "version": "1.1.0",
+  "version": "1.2.7",
   "execution": "data",
   "description": "Deep OLED dark Orca theme with warm amber-gold inline code, soft mist-lavender reasoning text, neutral gray sidebars, vivid Neon OLED code editor theme, and bundled Google Sans Code font.",
   "license": "MIT",
@@ -17,6 +17,11 @@
         "id": "neon-oled-dark",
         "title": "Neon OLED Dark",
         "path": "themes/neon-oled-dark.json"
+      },
+      {
+        "id": "orca-dark-bright-code",
+        "title": "Orca Dark · Bright Code",
+        "path": "themes/orca-dark-bright-code.json"
       }
     ],
     "fonts": [
