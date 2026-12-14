@@ -12,7 +12,13 @@
     "orca": ">=1.4.253"
   },
   "contributes": {
-    "themes": []
+    "themes": [
+      {
+        "id": "neon-oled-dark",
+        "title": "Neon OLED Dark",
+        "path": "themes/neon-oled-dark.json"
+      }
+    ]
   },
   "capabilities": []
 }
